@@ -5,11 +5,11 @@ on:
     - cron: "0 */9 * * *"
   push:
     branches:
-      - master
+      - main
       - gh-pages
   pull_request:
     branches:
-      - master
+      - main
       - gh-pages
   repository_dispatch:
     types: [notify]
